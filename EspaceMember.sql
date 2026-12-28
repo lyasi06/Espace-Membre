@@ -26,6 +26,21 @@ create table Connexion (
 
     FOREIGN KEY (user_id) references Users(id)
 );
+describe Users;
+show tables;
 
+insert into Users (nom, Prenom, email, password, formation_id)
+values ('Martin', 'Léa', 'lea.martin@example.com', '$2y$12$qNFL8RhObzYm5yaq/raHtequJ1isifMI8hlK02770GJ5KFdurrcva', 1),
+('Bernard', 'Hugo', 'hugo.bernard@example.com', '$2y$12$qNFL8RhObzYm5yaq/raHtequJ1isifMI8hlK02770GJ5KFdurrcva', 1),
+('Laurent', 'Emma', 'emma.laurent@example.com', '$2y$12$qNFL8RhObzYm5yaq/raHtequJ1isifMI8hlK02770GJ5KFdurrcva', 2),
+('Moreau', 'Lucas', 'lucas.moreau@example.com', '$2y$12$qNFL8RhObzYm5yaq/raHtequJ1isifMI8hlK02770GJ5KFdurrcva', 1),
+('Petit', 'Chloé', 'chloe.petit@example.com', '$2y$12$qNFL8RhObzYm5yaq/raHtequJ1isifMI8hlK02770GJ5KFdurrcva', 3),
+('Roux', 'Nathan', 'nathan.roux@example.com', '$2y$12$qNFL8RhObzYm5yaq/raHtequJ1isifMI8hlK02770GJ5KFdurrcva', 2);
+
+INSERT INTO Formation (nom_form) VALUES
+('Développement web'),
+('Design graphique'),
+('Data'),
+('Cybersécurité');
 
 
