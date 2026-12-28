@@ -1,16 +1,19 @@
-
 <?php
+$config = require __DIR__ . '/config.local.php';
 
-$host = "127.0.0.1";
-$user = "root";
-$password = "root";
-$database = "espaceMember";
-$port = 3309;
+try {
+    $conn = new mysqli(
+        $config['host'],
+        $config['user'],
+        $config['password'],
+        $config['database'],
+        $config['port']
+    );
 
-$conn = new mysqli($host, $user, $password, $database, $port);
+    $conn->set_charset("utf8mb4");
 
-if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
+    echo "Database connected successfully!";
+
+} catch (mysqli_sql_exception $e) {
+    die("Database connection failed: " . $e->getMessage());
 }
-
-echo "Database connected successfully!";
