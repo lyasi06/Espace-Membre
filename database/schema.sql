@@ -42,3 +42,5 @@ INSERT INTO Formation (nom_form) VALUES
 ('Design graphique'),
 ('Data'),
 ('Cybersécurité');
+
+select * from Users;

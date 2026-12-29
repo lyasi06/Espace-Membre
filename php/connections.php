@@ -1,5 +1,5 @@
 <?php
-$config = require __DIR__ . '/config.local.php';
+$config = require_once __DIR__ . '/config.local.php';
 
 try {
     $conn = new mysqli(
@@ -12,7 +12,7 @@ try {
 
     $conn->set_charset("utf8mb4");
 
-    echo "Database connected successfully!";
+    #echo "Database connected successfully!";
 
 } catch (mysqli_sql_exception $e) {
     die("Database connection failed: " . $e->getMessage());

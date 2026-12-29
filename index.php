@@ -1,3 +1,7 @@
+<?php
+session_start();
+require_once __DIR__ . "/php/connections.php";
+?>
 
 <!DOCTYPE html>
 <html lang="fr">
@@ -134,7 +138,7 @@
                     <p class="text-slate-500 mt-2">Remplissez le formulaire pour rejoindre notre espace membre.</p>
                 </div>
 
-                <form action="#" method="POST">
+                <form action="/php/registre.php" method="POST">
 
                     <div class="grid md:grid-cols-2 gap-5">
                         <div>
@@ -379,6 +383,9 @@
                 behavior: 'smooth'
             });
         }
+        if (window.location.hash === '#login') {
+    showPage('login');
+}
     </script>
 
 </body>
