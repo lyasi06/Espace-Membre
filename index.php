@@ -28,6 +28,10 @@ require_once __DIR__ . "/php/connections.php";
                     Inscription
                 </button>
                 <button onclick="showPage('profile')" class="hover:text-indigo-600">Mon Profil</button>
+                <button onclick="window.location.href='php/deconexion.php'"
+    class="text-red-600 hover:text-red-700">
+    Déconnexion
+</button>
             </div>
         </div>
     </nav>
@@ -138,11 +142,7 @@ require_once __DIR__ . "/php/connections.php";
                     <p class="text-slate-500 mt-2">Remplissez le formulaire pour rejoindre notre espace membre.</p>
                 </div>
 
-<<<<<<< HEAD
                 <form action="/php/registre.php" method="POST">
-=======
-                <form action="php/registre.php" method="POST">
->>>>>>> 5b2ad0236bbc837c82fc83f95be3bec4617f828c
 
                     <div class="grid md:grid-cols-2 gap-5">
                         <div>
@@ -389,6 +389,9 @@ require_once __DIR__ . "/php/connections.php";
         }
         if (window.location.hash === '#login') {
     showPage('login');
+}
+if (window.location.hash === '#profile') {
+    showPage('profile');
 }
     </script>
 

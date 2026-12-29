@@ -40,8 +40,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $historyStmt = $conn->prepare($historySql);
             $historyStmt->bind_param("i", $user['id']);
             $historyStmt->execute();
-
-            header("Location: ../index.php?page=profile");
+            
+            
+            header("Location: ../index.php#profile");
             exit();
 
         } else {
