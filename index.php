@@ -27,7 +27,12 @@ require_once __DIR__ . "/php/connections.php";
                 <button onclick="showPage('register')" class="bg-indigo-600 text-white px-5 py-2.5 rounded-lg hover:bg-indigo-700">
                     Inscription
                 </button>
-                <button onclick="showPage('profile')" class="hover:text-indigo-600">Mon Profil</button>
+                <?php if (isset($_SESSION['user_id'])): ?>
+    <button onclick="showPage('profile')"
+        class="px-5 py-3 rounded-lg hover:bg-indigo-600 hover:text-white transition">
+        Mon Profil
+    </button>
+<?php endif; ?>
                 <button onclick="window.location.href='php/deconexion.php'"
     class="text-red-600 hover:text-red-700">
     Déconnexion
@@ -254,7 +259,8 @@ require_once __DIR__ . "/php/connections.php";
 
 
     <!-- ================= PROFIL ================= -->
-    <section id="profile" class="page hidden">
+    <?php if (isset($_SESSION['user_id'])): ?>
+<section id="profile" class="page hidden">
 
         <main class="max-w-7xl mx-auto px-6 py-10">
 
@@ -365,6 +371,7 @@ require_once __DIR__ . "/php/connections.php";
         </main>
 
     </section>
+    <?php endif; ?> 
 
 
     <!-- FOOTER -->
