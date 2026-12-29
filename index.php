@@ -138,7 +138,11 @@ require_once __DIR__ . "/php/connections.php";
                     <p class="text-slate-500 mt-2">Remplissez le formulaire pour rejoindre notre espace membre.</p>
                 </div>
 
+<<<<<<< HEAD
                 <form action="/php/registre.php" method="POST">
+=======
+                <form action="php/registre.php" method="POST">
+>>>>>>> 5b2ad0236bbc837c82fc83f95be3bec4617f828c
 
                     <div class="grid md:grid-cols-2 gap-5">
                         <div>
@@ -217,7 +221,7 @@ require_once __DIR__ . "/php/connections.php";
                     <p class="text-slate-500 mt-2">Connectez-vous à votre espace membre.</p>
                 </div>
 
-                <form action="#" method="POST">
+                <form action="php/login.php" method="POST">
 
                     <div class="mb-5">
                         <label class="block font-semibold text-sm mb-2">Adresse e-mail</label>
