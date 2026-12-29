@@ -33,7 +33,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $_SESSION['nom'] = $user['Nom'];
             $_SESSION['prenom'] = $user['Prenom'];
             $_SESSION['email'] = $user['email'];
-
+            $_SESSION['formation_id'] = $user['formation_id'];
             $historySql = "INSERT INTO Connexion (user_id, historique)
                            VALUES (?, CURRENT_TIMESTAMP)";
 
