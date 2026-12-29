@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -134,7 +133,7 @@
                     <p class="text-slate-500 mt-2">Remplissez le formulaire pour rejoindre notre espace membre.</p>
                 </div>
 
-                <form action="#" method="POST">
+                <form action="php/registre.php" method="POST">
 
                     <div class="grid md:grid-cols-2 gap-5">
                         <div>
@@ -213,7 +212,7 @@
                     <p class="text-slate-500 mt-2">Connectez-vous à votre espace membre.</p>
                 </div>
 
-                <form action="#" method="POST">
+                <form action="php/login.php" method="POST">
 
                     <div class="mb-5">
                         <label class="block font-semibold text-sm mb-2">Adresse e-mail</label>
